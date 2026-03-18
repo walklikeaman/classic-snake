@@ -20,6 +20,12 @@ After the repository is pushed to GitHub, the game can be published with GitHub 
 - Repository: `https://github.com/walklikeaman/classic-snake`
 - Planned Pages URL: `https://walklikeaman.github.io/classic-snake/`
 
+## Lowest-Friction Options
+
+- Best for players: open the GitHub Pages link in a browser.
+- Best for a local macOS launch: double-click `play.command`.
+- Best for development: run `npm run dev`.
+
 ![Snake gameplay](./snake-smoke.png)
 
 ## Features
@@ -66,6 +72,16 @@ http://127.0.0.1:4173
 ```
 
 If you only want to play the game, use the GitHub Pages link instead of running it locally.
+
+### One-Click Local Launch on macOS
+
+If you are on macOS, you can launch the game locally by double-clicking:
+
+```text
+play.command
+```
+
+That script starts a local static server, opens the browser automatically, and stops the server when you close the dialog.
 
 ## Test
 
