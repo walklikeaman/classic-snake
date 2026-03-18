@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel" aria-labelledby="game-title">
+        <div class="panel__header">
+          <div>
+            <p class="eyebrow">Classic Arcade</p>
+            <h1 id="game-title">Snake</h1>
+          </div>
+          <div class="scoreboard" aria-live="polite">
+            <div>
+              <span class="scoreboard__label">Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div>
+              <span class="scoreboard__label">Best</span>
+              <strong id="best-score">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <p class="status" id="status">Use arrow keys or WASD to steer.</p>
+
+        <div
+          class="board"
+          id="board"
+          role="grid"
+          aria-label="Snake game board"
+        ></div>
+
+        <div class="actions">
+          <button type="button" id="pause-button">Pause</button>
+          <button type="button" id="restart-button">Restart</button>
+        </div>
+
+        <label class="speed-control" for="speed-slider">
+          <span class="speed-control__header">
+            <span class="speed-control__label">Speed</span>
+            <strong id="speed-level">Level 2</strong>
+          </span>
+          <input
+            id="speed-slider"
+            type="range"
+            min="1"
+            max="7"
+            step="1"
+            value="2"
+            aria-describedby="speed-hint"
+          />
+          <span class="speed-control__hint" id="speed-hint">
+            Slower on the left, faster on the right.
+          </span>
+        </label>
+
+        <div class="controls" aria-label="Touch controls">
+          <button type="button" class="control-button control-button--up" data-direction="up">
+            Up
+          </button>
+          <button type="button" class="control-button control-button--left" data-direction="left">
+            Left
+          </button>
+          <button type="button" class="control-button control-button--down" data-direction="down">
+            Down
+          </button>
+          <button type="button" class="control-button control-button--right" data-direction="right">
+            Right
+          </button>
+        </div>
+
+        <p class="help">
+          Pause with <kbd>Space</kbd> or <kbd>P</kbd>. Restart with <kbd>R</kbd> or <kbd>Enter</kbd> after a game over. Adjust speed with the slider.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
